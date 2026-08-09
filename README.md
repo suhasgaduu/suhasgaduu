@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Suhas 👋
 
-<!--
-**suhasgaduu/suhasgaduu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a Computer Science student from Hyderabad, India, currently focused on building my programming and software development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning **Python**  
+💻 Building projects and improving my problem-solving skills  
+🎯 Working toward a career in **Software Development**  
+📚 Exploring Computer Science and modern technologies  
+
+---
+
+## 🛠️ Tech Stack
+
+**Currently Learning**
+- Python
+- Git & GitHub
+- Programming Fundamentals
+- Problem Solving
+
+---
+
+## 🚀 My Goals
+
+- Build real-world projects
+- Strengthen my programming fundamentals
+- Learn new technologies
+- Contribute to open-source projects
+- Start my career in the IT industry
+
+---
+
+## 📫 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/suhas-kalapala-547853428/)
+
+---
+
+⭐ Thanks for visiting my profile!
